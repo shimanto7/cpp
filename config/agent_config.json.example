@@ -1,0 +1,38 @@
+{
+    "credentials": {
+        "username": "your_robinhood_email@example.com",
+        "password": "your_password",
+        "device_token": "generate-a-uuid-here-e.g.-550e8400-e29b-41d4-a716-446655440000",
+        "client_id": "c82SH0WZOsabOXGP2sxqcj34FxkvfnWRZBKlBjFS"
+    },
+
+    "watchlist": [
+        "AAPL",
+        "TSLA",
+        "NVDA",
+        "MSFT",
+        "AMZN"
+    ],
+
+    "strategy": {
+        "name": "moving_average",
+        "short_window": 10,
+        "long_window": 30,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0
+    },
+
+    "risk": {
+        "max_position_pct": 0.10,
+        "stop_loss_pct": 0.05,
+        "take_profit_pct": 0.15,
+        "daily_loss_limit": 0.02,
+        "max_open_positions": 5
+    },
+
+    "poll_interval_secs": 60,
+    "paper_trading": true,
+    "auto_start": false,
+    "log_file": "agent.log"
+}
