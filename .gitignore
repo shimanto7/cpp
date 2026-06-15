@@ -1,0 +1,7 @@
+build/
+*.o
+*.a
+*.so
+agent.log
+logs/
+config/agent_config.json
